@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adrina – AI Sales Learning Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">Adrina</div>
+
+  <!-- Hamburger Icon -->
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="ai-agent.html">AI Agent</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li id="authArea"></li>
+
+
+      <li><a href="https://elevenlabs.io/app/talk-to?agent_id=agent_9601kaxw4474fs7srpvh9srbth7k="_blank" class="btn">Try Free</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="hero">
+    <h1>AI Sales Learning <br><span>Made Simple</span></h1>
+    <p>
+      Practice real sales conversations with Adrina – your smart AI sales coach.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="https://elevenlabs.io/app/talk-to?agent_id=agent_9601kaxw4474fs7srpvh9srbth7k" target="_blank" class="primary">
+        Start Learning
+      </a>
+
+      <button class="secondary" onclick="openFeedback()">
+        Give Feedback
+      </button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>About Adrina</h2>
+    <p>
+      Adrina is an AI-powered sales learning platform built to help sales professionals improve their real-world performance through practice, not theory. Instead of static courses or generic training, Adrina uses real-time AI simulations to let learners practice pitch delivery, objection handling, and closing conversations in a realistic sales environment.
+    </p>
+    
+    <p>
+      What makes Adrina different is its ability to adapt to each learner. The platform analyzes every interaction and provides instant, actionable feedback based on individual strengths and gaps. This personalized approach helps sales professionals learn faster, gain confidence, and master high-impact sales skills — making Adrina a smarter, modern alternative to traditional sales training.
+    </p>
+  </section>
+
+
+<!-- AI AGENTS -->
+<section id="agent" class="agent">
+  <h2>AI Agents</h2>
+
+  <div class="ai-agent-buttons">
+    <a href="https://elevenlabs.io/app/talk-to?agent_id=agent_9601kaxw4474fs7srpvh9srbth7k" target="_blank" class="ai-btn">
+      🤖 AI Voice Agent
+    </a>
+
+    <a href="https://elevenlabs.io/app/talk-to?agent_id=agent_9601kaxw4474fs7srpvh9srbth7k" target="_blank" class="ai-btn">
+      💬 Chat AI
+    </a>
+
+    <a href="#" class="ai-btn">
+      🎯 Pitch Practice
+    </a>
+
+    <a href="#" class="ai-btn">
+      📊 Performance Feedback
+    </a>
+  </div>
+</section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
